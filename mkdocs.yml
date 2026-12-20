@@ -15,6 +15,7 @@ theme:
 nav:
   - Accueil: index.md
   - Matériel:
+      - Horloge astable au 555: hardware/555-clock.md
       - État des essais: hardware/status.md
   - Architecture:
       - Vue d'ensemble: architecture/overview.md
