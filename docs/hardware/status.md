@@ -1,10 +1,10 @@
-﻿# État des essais matériels
+# État des essais matériels
 
 Cette page distingue les plans des résultats observés sur du matériel réel.
 
 | Sous-système | Statut | Preuve / notes |
 | --- | --- | --- |
-| Oscillateur autonome au 555 | À préparer | Référence du 555 à identifier ; valeurs et schémas non figés ; aucun essai réalisé |
+| Oscillateur autonome au 555 | Testé | NE555P assemblé sur breadboard ; LED clignotante et vitesse variable avec le potentiomètre. Alimentation mesurée à 4,92 V en sortie du module et environ 5 V entre les broches 8 et 1. Lecture DC de 3,63 V sur OUT au réglage maximal, non suffisante pour caractériser le signal. Fréquence et niveaux haut/bas encore à mesurer. Voir [le compte rendu de la première horloge](../construction/premiere-horloge-avec-un-ne555.md). |
 | W65C02S, horloge et reset | À étudier | Étape ultérieure, après validation de l'horloge autonome |
 | Mémoire et décodage d'adresses | À étudier | Aucun essai réalisé |
 | Entrées/sorties | À étudier | Aucun essai réalisé |

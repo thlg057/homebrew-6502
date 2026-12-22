@@ -51,13 +51,13 @@ L'horloge ne signifie pas non plus que tous les composants de l'ordinateur poss�
 
 Une horloge lente est plus facile à observer et à comprendre. Elle permet de suivre les changements d'état sans commencer immédiatement avec des fréquences élevées.
 
-Nous allons donc étudier la génération d'un signal avec un NE555. Cette première expérience servira à comprendre la fréquence, la période et la forme du signal.
+Nous avons commencé par étudier la génération d'un signal avec un NE555. Le montage réalisé permet d'observer le clignotement d'une LED et de constater l'effet d'un potentiomètre sur la vitesse. La fréquence et la période restent à mesurer avec un instrument adapté.
 
 **Important :** le signal produit par le NE555 ne sera pas raccordé au W65C02S avant vérification de la documentation du processeur. Il faudra notamment contrôler les niveaux électriques et les exigences temporelles de son entrée d'horloge.
 
 ## Une première expérience
 
-La prochaine étape sera de réaliser un oscillateur astable à base de NE555, puis d'observer son signal de sortie. Nous commencerons par identifier précisément le composant disponible et les composants passifs dont nous disposons.
+Un premier oscillateur astable à base de NE555P a été assemblé sur breadboard. La LED clignote et le potentiomètre fait varier la vitesse du clignotement. Le détail du câblage et les résultats des premiers essais sont consignés dans [Première horloge avec un NE555](../construction/premiere-horloge-avec-un-ne555.md).
 
 ## Question complémentaire
 

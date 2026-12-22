@@ -1,7 +1,7 @@
-﻿# Horloge astable au 555 — étude préliminaire
+# Horloge astable au 555 — étude préliminaire
 
-**Statut : À préparer**  
-Cette page décrit une proposition de travail, pas un montage réalisé ni validé. La référence du circuit 555 disponible doit encore être identifiée. Les caractéristiques chiffrées ci-dessous utilisent la datasheet TI de la famille xx555 comme référence candidate ; elles devront être revérifiées contre le fabricant et la référence exacte du composant.
+**Statut : premier montage assemblé et testé visuellement**  
+Un NE555P a été monté sur breadboard avec une LED et un potentiomètre. Le clignotement est visible et sa vitesse varie avec le potentiomètre. Les mesures de fréquence, de période et des niveaux de sortie restent à faire. Cette page conserve l'étude des exigences pour une éventuelle utilisation comme horloge du W65C02S ; elle ne vaut pas validation d'une connexion au processeur. Voir le [compte rendu de l'expérience](../construction/premiere-horloge-avec-un-ne555.md).
 
 ## Objectif
 
@@ -99,7 +99,7 @@ Pour la famille xx555, TI donne des temps de montée et de descente typiques de 
 
 ## Schémas et statut
 
-Les schémas détaillés Fritzing et les exports seront ajoutés après confirmation de la référence du 555 et choix de la variante de valeurs. Le dessin de câblage devra reprendre le boîtier réel et ses broches. Aucun essai physique n'a encore été rapporté.
+Le premier montage physique est décrit dans le [compte rendu de la première horloge](../construction/premiere-horloge-avec-un-ne555.md). Les observations confirment un clignotement dont la vitesse varie avec le potentiomètre. La caractérisation électrique reste incomplète : fréquence, période, niveaux haut et bas et rapport cyclique devront être mesurés avec un instrument adapté. La connexion au W65C02S reste interdite tant que les exigences électriques et temporelles ne sont pas démontrées.
 
 ## Références
 

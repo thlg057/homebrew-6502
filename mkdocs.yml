@@ -1,4 +1,4 @@
-﻿site_name: Ordinateur 8 bits W65C02S
+site_name: Ordinateur 8 bits W65C02S
 site_description: Carnet de construction d'un ordinateur 8 bits sur breadboards
 site_url: https://thlg057.github.io/homebrew-6502/
 repo_url: https://github.com/thlg057/homebrew-6502
@@ -14,6 +14,8 @@ theme:
 
 nav:
   - Accueil: index.md
+  - Construction:
+      - Première horloge avec un NE555: construction/premiere-horloge-avec-un-ne555.md
   - Matériel:
       - Horloge astable au 555: hardware/555-clock.md
       - État des essais: hardware/status.md
